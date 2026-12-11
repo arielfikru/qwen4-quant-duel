@@ -1,0 +1,35 @@
+{
+ "arm": "gemma4-12b-q4km",
+ "repo": "unsloth/gemma-4-12b-it-GGUF",
+ "pattern": "gemma-4-12b-it-Q4_K_M.gguf",
+ "size_gb": 7.12,
+ "gpu": "A10G",
+ "download_seconds": 36,
+ "ctx_np": [
+  49152,
+  4
+ ],
+ "vram_after_load_mib": "9913, 23028",
+ "buffers": [],
+ "gen_seconds": 4806,
+ "acc": {
+  "math": 0.6154,
+  "mmlupro": 0.5938,
+  "indommlu": 0.0,
+  "gpqa": 0.0714,
+  "lcb": 0.2152,
+  "tools": 1.0
+ },
+ "truncated": {
+  "math": 2,
+  "mmlupro": 5,
+  "indommlu": 0,
+  "gpqa": 10,
+  "lcb": 47,
+  "tools": 0
+ },
+ "errors": 0,
+ "had_reasoning": 0,
+ "total_tokens": 674261,
+ "n": 141
+}

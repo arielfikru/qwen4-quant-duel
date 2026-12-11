@@ -1,0 +1,81 @@
+{
+ "arm": "qwen4-iq2-m",
+ "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+ "pattern": "UD-IQ2_M/*",
+ "size_gb": 26.61,
+ "gpu": "A10G",
+ "download_seconds": 146,
+ "ctx_np": [
+  32768,
+  8
+ ],
+ "vram_after_load_mib": "15399, 23028",
+ "buffers": [],
+ "gen_seconds": 2439,
+ "acc": {
+  "math": 0.7533,
+  "mmlupro": 0.7667,
+  "indommlu": 0.7567,
+  "gpqa": 0.697,
+  "lcb": 0.3657,
+  "tools": 0.8175
+ },
+ "truncated": {
+  "math": 9,
+  "mmlupro": 14,
+  "indommlu": 1,
+  "gpqa": 7,
+  "lcb": 19,
+  "tools": 1
+ },
+ "errors": 0,
+ "had_reasoning": 0,
+ "total_tokens": 543753,
+ "n": 1523,
+ "speed_plain": {
+  "tok_s_median": 90.0,
+  "tok_s_all": [
+   89.4,
+   90.2,
+   90.7,
+   89.8,
+   89.0,
+   90.3,
+   88.6,
+   90.6,
+   91.2,
+   90.0,
+   91.3,
+   90.1,
+   89.8,
+   89.5,
+   86.5,
+   90.1
+  ],
+  "draft_accept": null,
+  "vram_mib": "14381"
+ },
+ "speed_mtp": {
+  "tok_s_median": 143.7,
+  "tok_s_all": [
+   139.1,
+   140.9,
+   143.1,
+   148.2,
+   114.0,
+   129.9,
+   134.7,
+   147.1,
+   148.1,
+   144.4,
+   153.9,
+   144.5,
+   148.7,
+   118.1,
+   150.0,
+   133.8
+  ],
+  "draft_accept": 0.824,
+  "vram_mib": "15081"
+ }
+}

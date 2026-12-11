@@ -1,0 +1,33 @@
+{
+ "arm": "strata-compact",
+ "repo": "strata-engine/Qwen4-35B-A3B-Strata",
+ "pattern": "Compact.strata + PLE-Q4",
+ "gpu": "A10G",
+ "download_seconds": 145,
+ "ctx_np": [
+  49152,
+  4
+ ],
+ "vram_after_load_mib": "14798, 23028",
+ "gen_seconds": 2274,
+ "acc": {
+  "math": 0.3103,
+  "mmlupro": 0.3684,
+  "indommlu": 0.0,
+  "gpqa": 0.4762,
+  "lcb": 0.075,
+  "tools": 1.0
+ },
+ "truncated": {
+  "math": 14,
+  "mmlupro": 6,
+  "indommlu": 3,
+  "gpqa": 5,
+  "lcb": 17,
+  "tools": 0
+ },
+ "errors": 0,
+ "had_reasoning": 0,
+ "total_tokens": 439688,
+ "n": 114
+}

@@ -1,0 +1,35 @@
+{
+ "arm": "qwen4-iq2-xxs",
+ "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+ "pattern": "UD-IQ2_XXS/*",
+ "size_gb": 23.4,
+ "gpu": "A10G",
+ "download_seconds": 110,
+ "ctx_np": [
+  49152,
+  4
+ ],
+ "vram_after_load_mib": "12484, 23028",
+ "buffers": [],
+ "gen_seconds": 760,
+ "acc": {
+  "math": 0.5,
+  "mmlupro": 0.6,
+  "indommlu": 0.5,
+  "gpqa": 0.2308,
+  "lcb": 0.1111,
+  "tools": 0.5
+ },
+ "truncated": {
+  "math": 0,
+  "mmlupro": 1,
+  "indommlu": 0,
+  "gpqa": 3,
+  "lcb": 7,
+  "tools": 0
+ },
+ "errors": 0,
+ "had_reasoning": 0,
+ "total_tokens": 147414,
+ "n": 55
+}

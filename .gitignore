@@ -1,0 +1,7 @@
+__pycache__/
+data/gpqa.jsonl
+results/pilot-old/
+results/*.limit*
+results/invalid/
+data/lcb.jsonl
+results-dropped/
